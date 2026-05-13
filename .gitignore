@@ -1,0 +1,32 @@
+# Configuração por cliente
+config.json
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+*.spec
+
+# Executáveis gerados localmente
+*.exe
+
+# Ambiente virtual
+venv/
+.venv/
+env/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Planilhas de teste
+sheets/
